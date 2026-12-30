@@ -1,0 +1,29 @@
+{
+  "name": "experiments",
+  "version": "1.0.0",
+  "description": "Node.js, Express, GraphQL, and MongoDB backend experiments (Exp 1–10)",
+  "main": "exp9.js",
+  "scripts": {
+    "exp1": "node exp1.js",
+    "exp2": "node exp2.js",
+    "exp3": "node exp3.js",
+    "exp4": "node exp4.js",
+    "exp5": "node exp5.js",
+    "exp6": "node exp6.js",
+    "exp7": "node exp7.js",
+    "exp8": "node exp8.js",
+    "exp9": "node exp9.js",
+    "exp10": "node exp10.js",
+    "start": "node exp9.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.8.0",
+    "mongodb": "^8.0.0"
+  }
+}
