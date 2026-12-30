@@ -1,0 +1,9 @@
+{
+  "name": "assignment-3-static-header-server",
+  "version": "1.0.0",
+  "description": "Static file and custom header server using Node.js built-in http module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
